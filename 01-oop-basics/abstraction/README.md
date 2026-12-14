@@ -64,6 +64,6 @@ Ford Mustang : Shifted to gear 1
 Ford Mustang : Accelerating to 20 km/h
 Ford Mustang : Shifted to gear 2
 Ford Mustang : Accelerating to 40 km/h
-Ford Mustang :Braking! Speed is now 20 km/h
+Ford Mustang : Braking! Speed is now 20 km/h
 Ford Mustang : Engine turned off.
 ```

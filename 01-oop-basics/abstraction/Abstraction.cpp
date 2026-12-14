@@ -68,7 +68,7 @@ class SportsCar: public Car{
     void brake(){
         currentSpeed -=20;
         if(currentSpeed<0) currentSpeed=0;
-        cout<<brand<<" "<<model<<" :Braking! Speed is now "<<currentSpeed<<" km/h"<<endl;
+        cout<<brand<<" "<<model<<" : Braking! Speed is now "<<currentSpeed<<" km/h"<<endl;
     }
     void stopEngine(){
         isEngineOn=false;

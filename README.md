@@ -13,6 +13,7 @@ The path goes from **Low-Level Design (LLD)**, meaning how to structure classes 
 | # | Topic | Notes & Code |
 |-----|-------|--------------|
 | 1 | Abstraction | [01-oop-basics/abstraction](01-oop-basics/abstraction) |
+| 2 | Encapsulation | [01-oop-basics/encapsulation](01-oop-basics/encapsulation) |
 
 ---
 
@@ -24,8 +25,8 @@ The path goes from **Low-Level Design (LLD)**, meaning how to structure classes 
 
 **1. OOP Basics**
 - ✅ [Abstraction](01-oop-basics/abstraction)
-- ⏳ Encapsulation
-- ⬜ Inheritance
+- ✅ [Encapsulation](01-oop-basics/encapsulation)
+- ⏳ Inheritance
 - ⬜ Polymorphism
 
 **2. Relationships & UML**
